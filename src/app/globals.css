@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #79C53D;
+  --color-primary-dark: #5fa02d;
+  --color-secondary: #EB3007;
+  --color-secondary-dark: #c42706;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+}

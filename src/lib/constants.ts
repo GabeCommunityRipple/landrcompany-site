@@ -1,0 +1,27 @@
+export const SITE = {
+  name: "L & R Company",
+  shortName: "LandR",
+  domain: "landrcompany.com",
+  url: "https://landrcompany.com",
+  phone: "(434) 960-2321",
+  phoneHref: "tel:+14349602321",
+  email: "landrcompany1@gmail.com",
+  address: {
+    street: "P.O. Box 284",
+    city: "Gordonsville",
+    region: "VA",
+    postalCode: "22942",
+    country: "US",
+  },
+  geo: { lat: 38.1371, lng: -78.1883 },
+  tagline: "Landscaping, Tree Service & Hardscaping in Gordonsville, VA",
+  services: [
+    "Lawn Care",
+    "Landscaping",
+    "Hardscaping",
+    "Tree Trimming & Removal",
+    "Fence Construction",
+    "Retaining Walls",
+    "Stump Removal",
+  ],
+} as const;
